@@ -1,0 +1,1 @@
+# Log fetcher placeholder

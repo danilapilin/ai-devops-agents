@@ -1,0 +1,7 @@
+railway:
+  project_id: "${TG_BOT_RAILWAY_PROJECT_ID}"
+  service_name: "tg_bot"
+git:
+  repo_owner: "danilapilin"
+  repo_name: "tg_bot"
+  base_branch: "main"

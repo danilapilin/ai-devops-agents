@@ -1,0 +1,10 @@
+{
+  "last_run": null,
+  "fixed_errors": {},
+  "failed_fixes": [],
+  "statistics": {
+    "total_errors_found": 0,
+    "total_fixes_applied": 0,
+    "total_prs_created": 0
+  }
+}
