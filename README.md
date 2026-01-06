@@ -1,6 +1,24 @@
-# Sansio
+# 🤖 AI DevOps Agents
 
-This folder contains code that can be used by alternative Flask
-implementations, for example Quart. The code therefore cannot do any
-IO, nor be part of a likely IO path. Finally this code cannot use the
-Flask globals.
+Коллекция автономных AI-агентов для автоматизации DevOps процессов.
+
+## 🎯 Мониторимые проекты
+
+| Проект | Статус | Репозиторий |
+|--------|--------|-------------|
+| **tg_bot** | ✅ Active | [danilapilin/tg_bot](https://github.com/danilapilin/tg_bot) |
+
+## 🚀 Агенты
+
+### ✅ Autonomous Agent (В разработке)
+- Мониторинг логов и автоматическое исправление ошибок
+- Анализ через Claude API
+- Автоматические pull requests
+
+### 🚧 Planned
+- Analytics Agent - Сбор метрик
+- Testing Agent - Автотесты  
+- Deployment Agent - Автодеплой
+
+## 📄 Лицензия
+MIT License
